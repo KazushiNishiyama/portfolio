@@ -1,0 +1,13 @@
+Assets/
+tmp/
+
+Generated/*.png
+!Generated/portfolio-v3-hero.png
+!Generated/portfolio-v3-works-overview.png
+!Generated/portfolio-v3-medical-systems.png
+!Generated/portfolio-v3-nursery-dx.png
+!Generated/portfolio-v3-web-production.png
+!Generated/portfolio-image2-03-moonartnight.png
+
+desktop.ini
+Thumbs.db

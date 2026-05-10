@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>KazushiNishiyama | Unity / Web Creator</title>
+    <meta name="description" content="KazushiNishiyamaのポートフォリオ。Unity展示、Web制作、医療システム、保育園DX支援などの制作実績を紹介します。">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="site-bg" aria-hidden="true"></div>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="トップへ">
+        <span class="brand__mark"></span>
+        <span>KN</span>
+      </a>
+      <button class="menu-button" type="button" aria-label="メニューを開閉" aria-expanded="false" data-menu-button>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" data-nav>
+        <a href="#works">Works</a>
+        <a href="#medical">Medical</a>
+        <a href="#interactive">Interactive</a>
+        <a href="#dx">DX</a>
+        <a href="#web">Web</a>
+        <a href="#profile">Profile</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Portfolio hero">
+        <div class="hero__visual reveal">
+          <img src="Generated/portfolio-v3-hero.png" alt="KazushiNishiyama Unity / Web Creator のポートフォリオキービジュアル">
+        </div>
+        <div class="hero__bar reveal">
+          <p>Unity / Web Creator</p>
+          <a href="#works">制作実績を見る</a>
+        </div>
+      </section>
+
+      <section class="intro section reveal" id="profile">
+        <div class="section__kicker">Profile</div>
+        <div class="intro__grid">
+          <h1 class="split-title">
+            <span>現場を理解し、</span>
+            <span>使える形まで作る。</span>
+          </h1>
+          <div class="intro__body">
+            <p>合同会社SimArthur CTO、PastelSoft代表。医療システム、Unity展示、Web制作、DX支援まで、現場の課題整理から実装・運用更新まで横断して担当しています。</p>
+            <p>要件が固まりきっていない段階でも、観察・ヒアリング・プロトタイプ制作を通じて、実際に使える形へ落とし込むことを得意としています。</p>
+            <div class="chip-list" aria-label="対応領域">
+              <span>Unity / C#</span>
+              <span>HTML / CSS</span>
+              <span>JavaScript</span>
+              <span>WordPress</span>
+              <span>Python / Jetson</span>
+              <span>Android / AWS</span>
+              <span>UX Research</span>
+              <span>Image Processing</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section spread" id="works">
+        <div class="section__head reveal">
+          <span class="section__kicker">Selected Works</span>
+          <h2>制作実績</h2>
+          <p>医療シミュレーション、血流判定、インタラクティブ展示、保育園DX、番組公式サイト制作など。目的の異なる制作を、調査・設計から実装まで担当しています。</p>
+        </div>
+        <figure class="feature-image reveal" data-tilt>
+          <img src="Generated/portfolio-v3-works-overview.png" alt="制作実績の概要ビジュアル">
+        </figure>
+      </section>
+
+      <section class="work-list section" aria-label="制作物一覧">
+        <article class="work-card reveal">
+          <span class="work-card__number">01</span>
+          <h3>SimArthur</h3>
+          <p>国立循環器病研究センターと共同で、循環動態シミュレーションソフトを開発。技術設計、UI設計、数理モデルのWeb実装を主導しました。</p>
+          <div class="work-card__meta">
+            <span>2021年1月〜</span>
+            <span>HTML / CSS / JavaScript / WordPress</span>
+          </div>
+          <a href="https://simarthur.jp/" target="_blank" rel="noreferrer">simarthur.jp</a>
+        </article>
+
+        <article class="work-card reveal">
+          <span class="work-card__number">02</span>
+          <h3>糖尿病患者の血流判定システム</h3>
+          <p>PythonとJetson、Webカメラを用いた血流評価システム。駆血解除後に皮膚色が戻る過程を画像解析し、色変化をマッピングして可視化・評価できるよう設計しました。</p>
+          <div class="work-card__meta">
+            <span>2025年</span>
+            <span>Python / Jetson / Web Camera / Image Processing</span>
+          </div>
+        </article>
+
+        <article class="work-card reveal">
+          <span class="work-card__number">03</span>
+          <h3>Moon Art Night</h3>
+          <p>来場者が描いたイラストをUnity上にリアルタイム反映する展示演出を実装。描画UI、アセット取り込み、座標配置、エフェクト制御まで担当しました。</p>
+          <div class="work-card__meta">
+            <span>2024年</span>
+            <span>Unity / C# / Interactive Art</span>
+          </div>
+        </article>
+
+        <article class="work-card reveal">
+          <span class="work-card__number">04</span>
+          <h3>保育園DX化支援</h3>
+          <p>都内保育園に常駐して業務観察とヒアリングを実施。約100項目の課題をスコア化し、連絡帳電子化と引き継ぎ管理に向けたAndroidアプリを開発しました。</p>
+          <div class="work-card__meta">
+            <span>2025年</span>
+            <span>Android / AWS / UX Research / Biodesign</span>
+          </div>
+        </article>
+
+        <article class="work-card reveal">
+          <span class="work-card__number">05</span>
+          <h3>Business Tiger Summit</h3>
+          <p>テレビ番組の公式Webサイトを制作。番組告知・情報発信のためのコーディング、画像加工、公開後の更新作業を担当しました。</p>
+          <div class="work-card__meta">
+            <span>2024年10月</span>
+            <span>HTML / CSS</span>
+          </div>
+          <a href="https://business-tigersummit.com/" target="_blank" rel="noreferrer">business-tigersummit.com</a>
+        </article>
+      </section>
+
+      <section class="case section" id="medical">
+        <div class="case__copy reveal">
+          <span class="section__kicker">Medical Systems</span>
+          <h2 class="split-title">
+            <span>血流を測る。</span>
+            <span>循環を見せる。</span>
+          </h2>
+          <p>SimArthurでは循環パラメータの可視化とWeb実装を担当。糖尿病患者の血流判定システムでは、PythonとJetson、Webカメラを用いて、駆血解除後に血流が戻る状態を色でマッピングし、回復過程を評価できる仕組みを設計しました。</p>
+        </div>
+        <figure class="feature-image reveal" data-tilt>
+          <img src="Generated/portfolio-v3-medical-systems.png" alt="医療システム制作実績のビジュアル">
+        </figure>
+      </section>
+
+      <section class="case case--reverse section" id="interactive">
+        <div class="case__copy reveal">
+          <span class="section__kicker">Interactive Art</span>
+          <h2 class="split-title">
+            <span>描画を取り込み、</span>
+            <span>展示を動かす。</span>
+          </h2>
+          <p>ムーンアートナイト下北沢で、来場者が描いたイラストをUnity上にリアルタイム反映。描画UI、アセット取り込み、座標配置、エフェクト制御まで担当しました。</p>
+        </div>
+        <figure class="feature-image reveal" data-tilt>
+          <img src="Generated/portfolio-image2-03-moonartnight.png" alt="Moon Art Night のインタラクティブ展示ビジュアル">
+        </figure>
+      </section>
+
+      <section class="case section" id="dx">
+        <div class="case__copy reveal">
+          <span class="section__kicker">Nursery DX</span>
+          <h2 class="split-title">
+            <span>現場を観察し、</span>
+            <span>業務を整える。</span>
+          </h2>
+          <p>スタンフォード大学のバイオデザイン手法を参考に、東京都内の保育園に2日間常駐して業務観察と職員ヒアリングを実施。約100項目の課題を重要度・緊急度・実現性で整理し、特にニーズの高かった連絡帳の電子化と引き継ぎ管理に着目しました。</p>
+          <p>対応策として、保育士が日常的に使いやすいUIを重視したAndroidアプリを開発。一部AWS連携で引き継ぎデータの共有を支援し、提案した改善案の一部は施設改修時に正式採用され、現場運用にも反映されました。</p>
+        </div>
+        <figure class="feature-image reveal" data-tilt>
+          <img src="Generated/portfolio-v3-nursery-dx.png" alt="保育園DX化支援のビジュアル">
+        </figure>
+      </section>
+
+      <section class="case case--reverse section" id="web">
+        <div class="case__copy reveal">
+          <span class="section__kicker">Web Production</span>
+          <h2 class="split-title">
+            <span>公開してからも、</span>
+            <span>更新しやすく。</span>
+          </h2>
+          <p>Business Tiger Summitでは、番組公式サイトのコーディング、画像加工、情報更新を担当。見た目だけでなく、公開後の運用や導線整理まで考えたWeb制作を行います。</p>
+        </div>
+        <figure class="feature-image reveal" data-tilt>
+          <img src="Generated/portfolio-v3-web-production.png" alt="Web制作実績のビジュアル">
+        </figure>
+      </section>
+
+      <section class="closing section reveal" aria-label="Contact">
+        <p class="section__kicker">Contact</p>
+        <h2 class="split-title">
+          <span>相談から実装まで。</span>
+        </h2>
+        <p>要件が固まりきっていない段階から、実装可能な形に整理して進められます。</p>
+        <a class="button" href="#top">トップへ戻る</a>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
